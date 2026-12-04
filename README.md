@@ -12,7 +12,7 @@ Computer Engineering Student
 Windows Kernel Development • GPU Programming • Embedded Systems • Automotive AI
 ```
 
-I'm a 19-year-old Computer Engineering student focused on low-level software, real-time graphics, and hardware-oriented development.
+I'm a 20-year-old Computer Engineering student focused on low-level software, real-time graphics, and hardware-oriented development.
 Most of my work revolves around:
 
 * 🖥️ Windows Kernel & Systems Programming
